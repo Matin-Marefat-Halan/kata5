@@ -1,0 +1,41 @@
+### Maven y Compilación Java ###
+target/
+out/
+build/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.exe
+*.log
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse / NetBeans / VS Code ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+.vscode/
+
+### Sistemas Operativos y Temporales ###
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
