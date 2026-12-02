@@ -15,7 +15,7 @@ public class Main {
     private static final List<String> ROUTES = List.of("/api/v1/fibonacci/", "/api/v2/fibonacci/");
 
     public static void main(String[] args) throws InterruptedException, IOException {
-        String baseUrl = "http://localhost:8080";
+        String baseUrl = "http://localhost:8090";
         boolean loopMode = false;
 
         for (String arg : args) {
@@ -81,7 +81,7 @@ public class Main {
             String key = service + " (" + node + ")";
             counter.put(key, counter.getOrDefault(key, 0) + 1);
         }
-        System.out.printf("[%s] Node: %-6s | Service: %-20s | Backend: %-26s | Body: %s%n",
+        System.out.printf("[%s] Node: %-10s | Service: %-20s | Backend: %-26s | Body: %s%n",
                 route, node, service, backend, response.body());
     }
 
